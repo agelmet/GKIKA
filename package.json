@@ -1,0 +1,9 @@
+{
+  "name": "gkika-psychologist-gr",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Αδαμαντία Γκίκα — site + admin panel (texts, photos, Google titles). Netlify Functions + Edge + Blobs; owner saves never deploy, no env vars",
+  "dependencies": {
+    "@netlify/blobs": "^11.0.3"
+  }
+}

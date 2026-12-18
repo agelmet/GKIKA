@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /index.backup
+Disallow: /admin.html
+Disallow: /admin
+
+Sitemap: https://gkika-psychologist.gr/sitemap.xml

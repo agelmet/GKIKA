@@ -1,0 +1,26 @@
+[
+{
+"key": "/",
+"file": "index.html",
+"en": false,
+"title": "Ψυχολόγος Κόρινθος | Αδαμαντία Γκίκα, Κλινική Ψυχολόγος",
+"texts": 165,
+"photos": 9
+},
+{
+"key": "/en",
+"file": "en.html",
+"en": false,
+"title": "Psychologist in Corinth | Adamantia Gkika, Clinical Psychologist",
+"texts": 165,
+"photos": 9
+},
+{
+"key": "/privacy",
+"file": "privacy.html",
+"en": false,
+"title": "Πολιτική απορρήτου & cookies · Αδαμαντία Γκίκα",
+"texts": 30,
+"photos": 0
+}
+]
